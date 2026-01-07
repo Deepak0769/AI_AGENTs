@@ -1,0 +1,5 @@
+#backend:
+      cd e:\Projects\autonomous-AI-microservices\backend; python -m uvicorn app.main:app --host 127.0.0.1 --port 9000 --reload
+
+#frontend:
+    cd e:\Projects\autonomous-AI-microservices\frontend; npm start

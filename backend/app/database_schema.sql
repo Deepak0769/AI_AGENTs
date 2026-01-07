@@ -1,0 +1,1 @@
+-- Legacy Postgres schema (deprecated). Not used; project uses SQLite via code-managed schema.
